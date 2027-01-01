@@ -24,9 +24,9 @@ const GH = 'https://github.com/786riyaz';
 const LINKS = [
   ['Web', 'https://habit-tracker-riyaz.vercel.app/tracker'],
   ['Web - Stand Alone', 'https://786riyaz.github.io/Personal_Habit_Tracker___ReactJS'],
-  ['Windows', `${GH}/Electron___Projects/releases/tag/Habit_Tracker_2_SupaBase`],
+  ['Windows', `${GH}/Personal_Habit_Tracker___ElectronJS/releases/tag/v1.1.1`],
   ['Windows - Stand Alone', `${GH}/Electron___Projects/releases/tag/Habit_Tracker_1`],
-  ['Android APK', `${GH}/React_Native___Projects/releases/tag/Habit_Tracker_1_SupaBase`],
+  ['Android APK', `${GH}/Personal_Habit_Tracker___React_Native/releases/tag/v1.1.1`],
   ['Android APK - Stand Alone', `${GH}/React_Native___Projects/releases/tag/Habit_Tracker_1`],
 ];
 

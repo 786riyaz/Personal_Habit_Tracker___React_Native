@@ -4,7 +4,7 @@
 
 <p align="center">A habit tracker and to-do app for Android, built with React Native (Expo) and Supabase.<br>It shares its account and data with the <a href="https://habit-tracker-riyaz.vercel.app">web app</a>.</p>
 
-<p align="center"><b>Personal Habit Tracker on every platform:</b> <a href="https://habit-tracker-riyaz.vercel.app/tracker">Web</a> · <a href="https://github.com/786riyaz/Electron___Projects/releases/tag/Personal_Habit_Tracker_3_SupaBase_FireBase">Windows</a> · <a href="https://github.com/786riyaz/React_Native___Projects/releases/tag/Personal_Habit_Tracker_3_Supabase_FireBase">Android</a></p>
+<p align="center"><b>Personal Habit Tracker on every platform:</b> <a href="https://habit-tracker-riyaz.vercel.app/tracker">Web</a> · <a href="https://github.com/786riyaz/Personal_Habit_Tracker___ElectronJS/releases/tag/v1.1.1">Windows</a> · <a href="https://github.com/786riyaz/Personal_Habit_Tracker___React_Native/releases/tag/v1.1.1">Android</a></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/React_Native-0.88-61DAFB?logo=react&logoColor=black" alt="React Native 0.88">
@@ -344,8 +344,8 @@ Personal Habit Tracker is available on three platforms. All three use the same S
 | Platform | Get the app | Source code |
 |---|---|---|
 | **Web** | [Open live app](https://habit-tracker-riyaz.vercel.app/tracker) | [Repository](https://github.com/786riyaz/Personal_Habit_Tracker___NextJS) |
-| **Windows** | [Download](https://github.com/786riyaz/Electron___Projects/releases/tag/Personal_Habit_Tracker_3_SupaBase_FireBase) | [Repository](https://github.com/786riyaz/Electron___Projects/tree/main/03_Personal_Habit_Tracker-Supabase-Firebase) |
-| **Android** (this project) | [Download APK](https://github.com/786riyaz/React_Native___Projects/releases/tag/Personal_Habit_Tracker_3_Supabase_FireBase) | [Repository](https://github.com/786riyaz/React_Native___Projects/tree/main/03_Personal_Habit_Tracker-Supabase-Firebase) |
+| **Windows** | [Download](https://github.com/786riyaz/Personal_Habit_Tracker___ElectronJS/releases/tag/v1.1.1) | [Repository](https://github.com/786riyaz/Personal_Habit_Tracker___ElectronJS) |
+| **Android** (this project) | [Download APK](https://github.com/786riyaz/Personal_Habit_Tracker___React_Native/releases/tag/v1.1.1) | [Repository](https://github.com/786riyaz/Personal_Habit_Tracker___React_Native) |
 
 ```mermaid
 flowchart LR
